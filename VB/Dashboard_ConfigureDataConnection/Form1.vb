@@ -14,8 +14,7 @@ Namespace Dashboard_ConfigureDataConnection
 
 		Private Sub dashboardViewer1_ConfigureDataConnection(ByVal sender As Object, ByVal e As DashboardConfigureDataConnectionEventArgs)
 			If e.DataSourceName = "SQL Data Source 1" Then
-				Dim parameters As Access97ConnectionParameters = CType(e.ConnectionParameters, Access97ConnectionParameters)
-				parameters.UserName = "Admin"
+				Dim parameters As Access2007ConnectionParameters = CType(e.ConnectionParameters, Access2007ConnectionParameters)
 				parameters.Password = "password"
 			End If
 		End Sub
