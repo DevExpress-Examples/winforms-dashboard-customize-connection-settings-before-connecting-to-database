@@ -13,9 +13,8 @@ namespace Dashboard_ConfigureDataConnection {
         private void dashboardViewer1_ConfigureDataConnection(object sender,
             DashboardConfigureDataConnectionEventArgs e) {
             if (e.DataSourceName == "SQL Data Source 1") {
-                Access97ConnectionParameters parameters =
-                    (Access97ConnectionParameters)e.ConnectionParameters;
-                parameters.UserName = "Admin";
+                Access2007ConnectionParameters parameters =
+                    (Access2007ConnectionParameters)e.ConnectionParameters;
                 parameters.Password = "password";
             }
         }

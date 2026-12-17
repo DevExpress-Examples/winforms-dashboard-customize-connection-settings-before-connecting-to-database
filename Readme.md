@@ -6,7 +6,10 @@
 <!-- default badges end -->
 # BI Dashboard for WinForms - Change Connection Settings Before DashboardViewer Connects to a Database
 
-This example demonstrates how to handle the [ConfigureDataConnection](http://docs.devexpress.com/Dashboard/DevExpress.DashboardWin.DashboardViewer.ConfigureDataConnection) event to change connection settings and provide a username and a password before the DashboardViewer connects to a Microsoft Access database.
+This example demonstrates how to handle the [ConfigureDataConnection](http://docs.devexpress.com/Dashboard/DevExpress.DashboardWin.DashboardViewer.ConfigureDataConnection) event to change connection settings and provide a password before the DashboardViewer connects to a Microsoft Access database.
+
+> [!NOTE]
+> The example uses the `Access2007ConnectionParameters` class to connect to the password-protected *nwind.mdb* file. Install the [Microsoft Access Database Engine 2016](https://www.microsoft.com/en-us/download/details.aspx?id=54920) with the same bitness as the application (x86). The engine bitness usually must also match the bitness of the Microsoft Office installation on the computer.
 
 ![](/images/screenshot.png)
 

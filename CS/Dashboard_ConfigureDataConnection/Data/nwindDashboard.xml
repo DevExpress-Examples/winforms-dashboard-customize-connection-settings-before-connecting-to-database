@@ -2,7 +2,7 @@
 <Dashboard CurrencyCulture="en-US">
   <Title Text="Dashboard" />
   <DataConnections>
-    <DataConnection Name="nwindConnection" ProviderKey="Access97">
+    <DataConnection Name="nwindConnection" ProviderKey="Access2007">
       <Parameters>
         <Parameter Name="database" Value="..\..\Data\nwind.mdb" />
         <Parameter Name="read only" Value="1" />
@@ -13,12 +13,11 @@
   <DataSources>
     <SqlDataSource ComponentName="dataSource1">
       <Name>SQL Data Source 1</Name>
-      <Connection Name="nwindConnection" ProviderKey="Access97">
+      <Connection Name="nwindConnection" ProviderKey="Access2007">
         <Parameters>
           <Parameter Name="database" Value="..\..\Data\nwind.mdb" />
           <Parameter Name="read only" Value="1" />
           <Parameter Name="generateConnectionHelper" Value="false" />
-          <Parameter Name="userid" Value="Admin" />
           <Parameter Name="password" Value="password" />
         </Parameters>
       </Connection>
